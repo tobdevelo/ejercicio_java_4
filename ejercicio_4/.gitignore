@@ -1,0 +1,44 @@
+# Directorios de compilación y empaquetado
+######################################
+/target/
+/bin/
+
+# Archivos generados
+######################################
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+
+# Logs
+######################################
+*.log
+*.err
+*.out
+
+# Archivos de configuración de IDEs populares
+######################################
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Maven/Gradle cache
+######################################
+# Si usas Maven:
+# nothing else is typically needed if using Maven standard directory layout
+# Si usas Gradle:
+.gradle/
+build/
